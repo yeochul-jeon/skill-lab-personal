@@ -15,6 +15,6 @@ cd skill-lab-personal
 
 | 스킬 | 여는 시험 | 효과 시험 | 판정 |
 |---|---|---|---|
-| [write-unambiguous](skills/write-unambiguous/RESULT.md) | 10/10 | 차이 없음 | 수정 |
+| [write-unambiguous](skills/write-unambiguous/RESULT.md) | 10/10 | 3개 사례 중 1개에서 도움 | 조건부 합격 |
 
 계획과 검토 기록은 `docs/plan/` 에 있습니다.
